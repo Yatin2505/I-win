@@ -1,0 +1,93 @@
+.navbar {
+background: #0b0f1a;
+color: white;
+box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+}
+
+
+.nav-logo {
+font-size: 22px;
+font-weight: 700;
+}
+
+
+/* Desktop Menu */
+.nav-links {
+display: flex;
+gap: 25px;
+list-style: none;
+}
+
+
+.nav-links li a {
+color: white;
+text-decoration: none;
+font-size: 18px;
+transition: 0.3s;
+}
+
+
+.nav-links li a:hover {
+color: #4cb5ff;
+}
+
+
+/* Hamburger Button */
+.hamburger {
+display: none;
+cursor: pointer;
+}
+
+
+.bar {
+width: 28px;
+height: 3px;
+background: white;
+margin: 5px;
+transition: 0.4s;
+}
+
+
+/* Mobile Animation */
+.bar.active:nth-child(1) {
+transform: translateY(8px) rotate(45deg);
+}
+
+
+.bar.active:nth-child(2) {
+opacity: 0;
+}
+
+
+.bar.active:nth-child(3) {
+transform: translateY(-8px) rotate(-45deg);
+}
+
+
+/* Mobile Menu */
+@media (max-width: 768px) {
+.hamburger {
+display: block;
+}
+
+
+.nav-links {
+position: absolute;
+top: 70px;
+left: 0;
+width: 100%;
+background: #0b0f1a;
+flex-direction: column;
+text-align: center;
+padding: 20px 0;
+gap: 20px;
+height: 0;
+overflow: hidden;
+transition: 0.4s ease;
+}
+
+
+.nav-links.open {
+height: 250px;
+}
+}
